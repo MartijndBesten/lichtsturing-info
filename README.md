@@ -1,6 +1,6 @@
 # lichtsturing.info
 
-Dit is de **gegenereerde publieke distributie** van <https://lichtsturing.info>: een merkonafhankelijk kennisplatform
+Dit is de **gegenereerde publieke distributie** van <https://lichtsturing.info>: een kennisplatform
 over lichtsturing. Normen, productdocumentatie en projectspecificaties blijven leidend.
 
 - In `docs/` staat uitsluitend de statische website (HTML, CSS, JavaScript, zoekdata en sitemap), met onder `docs/3d/`
